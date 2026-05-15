@@ -1,0 +1,14 @@
+# =============================================================================
+# config/settings.yaml — Global Settings
+# =============================================================================
+
+# SSH connection timeouts (seconds)
+timeout:        10       # TCP connection timeout
+auth_timeout:   10       # Authentication handshake timeout
+banner_timeout: 15       # Banner/motd wait timeout
+
+# Concurrent device workers (increase for large inventories)
+max_workers: 5
+
+# Logging level: DEBUG | INFO | WARNING | ERROR
+log_level: INFO
