@@ -1,7 +1,7 @@
 # Network Automation Script Suite
 
-A Python-based network automation library for Cisco IOS devices, built with **Netmiko** and **Paramiko**.  
-Automates common network engineering tasks: interface polling, configuration backups, and VLAN auditing — across multiple devices simultaneously.
+A Python based network automation library for Cisco IOS devices, built with Netmiko and Paramiko.  
+Automates common network engineering tasks: interface polling, configuration backups, and VLAN auditing across multiple devices simultaneously.
 
 ---
 
